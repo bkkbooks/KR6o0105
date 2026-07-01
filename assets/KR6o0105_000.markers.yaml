@@ -1,0 +1,127 @@
+canonical_identifier: bkk:krp/KR6o0105/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6o0105_T_000-0240c13, ed: T, 'n': 0240c13}
+  - {type: line-break, offset: 0, content: '', id: KR6o0105_T_000-0240c14, ed: T, 'n': 0240c14}
+  - {type: line-break, offset: 0, content: '', id: KR6o0105_T_000-0240c15, ed: T, 'n': 0240c15}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6o0105_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6o0105_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6o0105_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6o0105_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '8', id: KR6o0105_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '4', id: KR6o0105_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '6', id: KR6o0105_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6o0105_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6o0105_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6o0105_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6o0105_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6o0105_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6o0105_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: s, id: KR6o0105_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: ., id: KR6o0105_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '1', id: KR6o0105_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '6', id: KR6o0105_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: '6', id: KR6o0105_T_000-bkkpn18}
+  - {type: punctuation, offset: 0, content: '6', id: KR6o0105_T_000-bkkpn19}
+  - {type: punctuation, offset: 0, content: ',', id: KR6o0105_T_000-bkkpn20}
+  - {type: punctuation, offset: 0, content: '1', id: KR6o0105_T_000-bkkpn21}
+  - {type: punctuation, offset: 0, content: '8', id: KR6o0105_T_000-bkkpn22}
+  - {type: punctuation, offset: 0, content: '4', id: KR6o0105_T_000-bkkpn23}
+  - {type: punctuation, offset: 0, content: '7', id: KR6o0105_T_000-bkkpn24}
+  - {type: punctuation, offset: 0, content: ']', id: KR6o0105_T_000-bkkpn25}
+  - {type: line-break, offset: 0, content: '', id: KR6o0105_T_000-0240c16, ed: T, 'n': 0240c16}
+  - {type: variant, offset: 0, length: 1, content: 京, 甲: 唐京}
+  - {type: variant, offset: 53, length: 1, content: 釋, 甲: 釋分}
+  - {type: variant, offset: 53, length: 1, content: 二, 甲: ''}
+  - {type: variant, offset: 564, length: 1, content: 簡, 甲: 揀}
+  - {type: variant, offset: 706, length: 1, content: 心, 甲: 王}
+  - {type: variant, offset: 809, length: 1, content: 不, 甲: 非}
+  - {type: variant, offset: 951, length: 1, content: 動, 甲: 風動}
+  - {type: variant, offset: 1238, length: 1, content: 生, 甲: ''}
+  - {type: variant, offset: 1287, length: 1, content: 根, 甲: 相}
+  - {type: variant, offset: 1290, length: 1, content: 未, 甲: ''}
+  - {type: variant, offset: 1358, length: 1, content: 成, 甲: 以成}
+  - {type: variant, offset: 1422, length: 1, content: 終, 甲: 終則顯}
+  - {type: variant, offset: 1501, length: 1, content: 我, 甲: 華}
+  - {type: variant, offset: 1512, length: 1, content: 藏, 甲: ''}
+  - {type: variant, offset: 1653, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 1774, length: 1, content: 緣, 甲: ''}
+  - {type: variant, offset: 1902, length: 2, content: 言無, 甲: 無有}
+  - {type: variant, offset: 1909, length: 1, content: 內, 甲: 明}
+  - {type: variant, offset: 2088, length: 1, content: 文, 甲: 文亦}
+  - {type: variant, offset: 2286, length: 1, content: 故, 甲: ''}
+  - {type: variant, offset: 2292, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2294, length: 1, content: 捨, 甲: 相}
+  - {type: variant, offset: 2298, length: 1, content: 退, 甲: 退也}
+  - {type: variant, offset: 2363, length: 1, content: 為, 甲: 有}
+  - {type: variant, offset: 2531, length: 1, content: 動, 甲: ''}
+  - {type: variant, offset: 2545, length: 1, content: 所, 甲: 無明所}
+  - {type: variant, offset: 2553, length: 3, content: 當知下, 原: ''}
+  - {type: variant, offset: 2559, length: 1, content: 明, 甲: 明名}
+  - {type: variant, offset: 2692, length: 1, content: 經, 甲: 經云}
+  - {type: variant, offset: 2874, length: 1, content: 結, 甲: 結成}
+  - {type: variant, offset: 2876, length: 1, content: 初, 甲: 言}
+  - {type: variant, offset: 3196, length: 1, content: 應, 甲: 應染}
+  - {type: variant, offset: 3236, length: 1, content: 教, 甲: 發}
+  - {type: variant, offset: 3394, length: 1, content: 本, 甲: 根本}
+  - {type: variant, offset: 3719, length: 1, content: 塵, 甲: 應}
+  - {type: variant, offset: 3755, length: 1, content: 他, 甲: 他行}
+  - {type: variant, offset: 3926, length: 1, content: 境, 甲: 境界}
+  - {type: variant, offset: 4085, length: 1, content: 答, 甲: 第}
+  - {type: variant, offset: 4411, length: 1, content: 明, 甲: 次明}
+  - {type: variant, offset: 4412, length: 1, content: 其, 甲: ''}
+  - {type: variant, offset: 4584, length: 1, content: 法, 甲: 以}
+  - {type: variant, offset: 5118, length: 2, content: 一切, 甲: 種種}
+  - {type: variant, offset: 5168, length: 1, content: 現, 甲: ''}
+  - {type: variant, offset: 5180, length: 1, content: 辨, 甲: ''}
+  - {type: variant, offset: 5961, length: 1, content: 增, 甲: 增其}
+  - {type: variant, offset: 6228, length: 1, content: 緣, 甲: 緣二字}
+  - {type: variant, offset: 6544, length: 1, content: 攝, 甲: 攝生}
+  - {type: variant, offset: 6728, length: 1, content: 約, 甲: 就}
+  - {type: variant, offset: 6794, length: 2, content: 以何, 甲: 何以}
+  - {type: variant, offset: 7068, length: 2, content: 惑無, 甲: 無惑}
+  - {type: variant, offset: 7174, length: 1, content: 則, 甲: 即}
+  - {type: variant, offset: 7218, length: 1, content: 本, 甲: 本不}
+  - {type: variant, offset: 7295, length: 1, content: 起, 甲: 故}
+  - {type: variant, offset: 7529, length: 1, content: 釋, 甲: 二釋}
+  - {type: variant, offset: 7920, length: 1, content: 凶, 甲: 以}
+  - {type: variant, offset: 8217, length: 1, content: 於, 甲: ''}
+  - {type: variant, offset: 8293, length: 1, content: 廢, 甲: 發}
+  - {type: variant, offset: 8299, length: 1, content: 說, 甲: 況}
+  - {type: variant, offset: 8376, length: 1, content: 散, 甲: 發}
+  - {type: variant, offset: 8552, length: 7, content: 後明未相應。行中, 甲: ''}
+  - {type: variant, offset: 8604, length: 1, content: 未, 甲: 後明未}
+  - {type: variant, offset: 8605, length: 1, content: 說, 甲: 諸}
+  - {type: variant, offset: 8616, length: 1, content: 然, 甲: 然此}
+  - {type: variant, offset: 8677, length: 1, content: 以, 甲: ''}
+  - {type: variant, offset: 8885, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 8938, length: 2, content: 熏真, 甲: 真熏}
+  - {type: variant, offset: 8982, length: 1, content: 右, 甲: 左}
+  - {type: variant, offset: 8985, length: 1, content: 左, 甲: 右}
+  - {type: variant, offset: 8998, length: 1, content: 次, 甲: 次以右脚置左髀上次}
+  - {type: variant, offset: 9121, length: 1, content: 大, 甲: 大義}
+  - {type: variant, offset: 9151, length: 1, content: 謂, 甲: 詐}
+  - {type: variant, offset: 9154, length: 1, content: 靜, 甲: 靜威}
+  - {type: variant, offset: 9609, length: 1, content: 之, 甲: 心者}
+  - {type: variant, offset: 9634, length: 1, content: 動, 甲: 勞}
+  - {type: variant, offset: 9638, length: 1, content: 便, 甲: 更}
+  - {type: variant, offset: 10207, length: 2, content: 埠場, 甲: 堆惕}
+  - {type: variant, offset: 10387, length: 2, content: 埠場, 甲: 堆惕}
+  - {type: variant, offset: 10463, length: 1, content: 大, 甲: ''}
+  - {type: variant, offset: 10592, length: 1, content: 下, 甲: ''}
+  - {type: variant, offset: 10604, length: 1, content: 則, 甲: 則能}
+  - {type: variant, offset: 10867, length: 1, content: 識, 甲: ''}
+  - {type: variant, offset: 10881, length: 1, content: 雖, 甲: 唯}
+  - {type: variant, offset: 10886, length: 1, content: 覺, 甲: ''}
+  - {type: variant, offset: 10893, length: 1, content: 但, 甲: 但云}
+  - {type: variant, offset: 11849, length: 1, content: 所, 甲: 所能}
+  - {type: variant, offset: 12548, length: 1, content: 歘, 甲: 忽}
+  - {type: variant, offset: 12596, length: 1, content: 歘, 甲: 忽}
+  - {type: variant, offset: 12712, length: 1, content: 悲, 甲: 大悲}
+  - {type: variant, offset: 12881, length: 1, content: 重, 甲: 竟}
+  - {type: variant, offset: 13242, length: 1, content: 止, 甲: 生}
+  - {type: variant, offset: 14472, length: 1, content: 下, 甲: 下句}
+  body: []
+  back: []
+hash: sha256:2c7adfec70eef3c5350b7ca0954facfc1bdce922466a7fcbcce124ebb7bae32f

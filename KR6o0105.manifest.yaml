@@ -1,0 +1,96 @@
+canonical_identifier: bkk:krp/KR6o0105/v1
+canonical_location: https://kanripo.org/bkk/KR6o0105/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘起信論義記
+  identifiers:
+    alt_id:
+    - T44n1846
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T44/T44n1846.xml
+    old_id: T44n1846
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0105_000.yaml, hash: 'sha256:3697f1c464082f32187528bf4e1b927b0978b9b92ad7e2762e8522052afb3a3c'}
+  - {seq: 1, filename: KR6o0105_001.yaml, hash: 'sha256:701a8fb73e86e6becb9542e666f3a753bfb37c087eb6b3f854237ce57ac606dd'}
+  - {seq: 3, filename: KR6o0105_003.yaml, hash: 'sha256:37ea848e7acacdf56c2901243eb8cd1f985709e70db1f895db8e0b90e3c82107'}
+  - {seq: 4, filename: KR6o0105_004.yaml, hash: 'sha256:25d47670a47b3f2feb597859334a292dd8dce5b167d2f4c78cbf7fdae59125a2'}
+  - {seq: 5, filename: KR6o0105_005.yaml, hash: 'sha256:a8c5579cb54fb15becba62c7879b111cb134ac1da7020dddd37e6801698db11c'}
+  - {seq: 6, filename: KR6o0105_006.yaml, hash: 'sha256:405f10b20cac68bb52b00e6f56633618fa479079b40d7add8d1519aaea5b9728'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0105_001.markers.yaml, hash: 'sha256:e2f552f5a8adf04f7123e3f0284a4ea2880eabe523d3ee6e46c1683ea41731a2'}
+  - {seq: 3, role: markers, filename: assets/KR6o0105_003.markers.yaml, hash: 'sha256:d75c4e7bf6007777d9730fdb0ceb830384e0d096f1dbf5df0172d9039495428d'}
+  - {seq: 4, role: markers, filename: assets/KR6o0105_004.markers.yaml, hash: 'sha256:6627e14b07673c0d603d79a2ba27f8ba7e7cedae977b55198e3f790aa3cf93ca'}
+  - {seq: 5, role: markers, filename: assets/KR6o0105_005.markers.yaml, hash: 'sha256:b687ed32d90f1501ffc122bf293877b4f5e230ad56020e82767b1e9d9465b40b'}
+  - {seq: 6, role: markers, filename: assets/KR6o0105_006.markers.yaml, hash: 'sha256:4fad129ecb94570c74ac9fb301d259f9854964ac5a15830786fcf8e7583b91d7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0105_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 14148
+  label: 大乘起信論義記卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0105_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 11171
+  label: 大乘起信論義記卷中本
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0105_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 9183
+  label: 大乘起信論義記卷中末
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6o0105_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 13195
+  label: 大乘起信論義記卷下本
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6o0105_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 14477
+  label: 大乘起信論義記下末
+  type: juan
+  level: 1
+hash: sha256:2556ec008722d900f5c8789c2057fe7fa0b2cadf0256da8d73098597ce3870d7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
